@@ -1,0 +1,42 @@
+{
+  "name": "agentprep",
+  "version": "0.1.0",
+  "description": "Make any repository agent-ready. Scans your project and generates AGENTS.md + portable Agent Skills so AI coding agents (Claude Code, Cursor, Codex, Copilot…) follow YOUR conventions.",
+  "type": "module",
+  "bin": {
+    "agentprep": "bin/agentprep.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "agent-skills",
+    "skills",
+    "skill.md",
+    "agents.md",
+    "claude-code",
+    "cursor",
+    "codex",
+    "copilot",
+    "mcp",
+    "ai-coding",
+    "developer-tools",
+    "scaffold",
+    "conventions"
+  ],
+  "author": "Elon (@ElonCmedia)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElonCmedia/agentprep.git"
+  },
+  "homepage": "https://github.com/ElonCmedia/agentprep#readme",
+  "bugs": {
+    "url": "https://github.com/ElonCmedia/agentprep/issues"
+  }
+}
