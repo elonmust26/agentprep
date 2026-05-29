@@ -145,5 +145,5 @@ you rely on? **Open an issue or PR** — detectors are small and self-contained.
 [MIT](./LICENSE)
 
 <div align="center">
-<sub>Built by <a href="https://x.com/ElonCmedia">@ElonCmedia</a> · for the agent-coding era.</sub>
+<sub>Built by <a href="https://x.com/elonmust26">@elonmust26</a> · for the agent-coding era.</sub>
 </div>

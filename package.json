@@ -29,14 +29,14 @@
     "scaffold",
     "conventions"
   ],
-  "author": "Elon (@ElonCmedia)",
+  "author": "Elon (@elonmust26)",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ElonCmedia/agentprep.git"
+    "url": "git+https://github.com/elonmust26/agentprep.git"
   },
-  "homepage": "https://github.com/ElonCmedia/agentprep#readme",
+  "homepage": "https://github.com/elonmust26/agentprep#readme",
   "bugs": {
-    "url": "https://github.com/ElonCmedia/agentprep/issues"
+    "url": "https://github.com/elonmust26/agentprep/issues"
   }
 }
